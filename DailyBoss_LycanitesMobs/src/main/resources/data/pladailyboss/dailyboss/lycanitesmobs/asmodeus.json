@@ -1,0 +1,9 @@
+{
+  "loot_table": [
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/stronghold_crossing"
+  ],
+  "encounter_timeout_ms": 600000,
+  "nbt": { "ForceNoDespawn": 1 }
+}

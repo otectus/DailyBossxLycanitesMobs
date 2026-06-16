@@ -1,0 +1,9 @@
+{
+  "loot_table": [
+    "minecraft:chests/ancient_city",
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/woodland_mansion"
+  ],
+  "encounter_timeout_ms": 600000,
+  "nbt": { "ForceNoDespawn": 1 }
+}

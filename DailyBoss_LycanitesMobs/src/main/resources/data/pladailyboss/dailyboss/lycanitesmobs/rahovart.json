@@ -1,0 +1,9 @@
+{
+  "loot_table": [
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/nether_bridge"
+  ],
+  "encounter_timeout_ms": 600000,
+  "nbt": { "ForceNoDespawn": 1 }
+}
